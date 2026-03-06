@@ -1,0 +1,33 @@
+Agent: Dr. Thompson, thanks for joining the onboarding call. How are things going?
+
+Dr. Thompson: Good, we're getting ready to implement. I just wanted to clarify a few things from our demo call.
+
+Agent: Of course, what's on your mind?
+
+Dr. Thompson: First, I mentioned the Epic integration. Our IT person says there's an API available, but it requires authentication. Will that be an issue?
+
+Agent: It shouldn't be. We can work with API authentication. I'll note that as a technical requirement. Anything else?
+
+Dr. Thompson: Yes - I realize we're also closed on Sundays and Mondays. I think I only mentioned weekdays before. So we're open Saturday, Tuesday through Friday.
+
+Agent: Interesting schedule. So Tuesday through Friday 8 AM to 6 PM, Saturday 9 AM to 1 PM, and closed Sunday/Monday?
+
+Dr. Thompson: Right. Also, after hours emergencies - we want those to go to our main hospital's ER instead of just our nurse line if we can't reach anyone.
+
+Agent: A backup routing for emergencies. That's good thinking. Do you have a number for that?
+
+Dr. Thompson: Yeah, it's the Springfield General ER: 555-0191.
+
+Agent: Got it. Anything else?
+
+Dr. Thompson: One more thing - we occasionally have Spanish-speaking patients. It would be great if the system could detect that and route to our bilingual staff.
+
+Agent: Language detection is possible. That's a valuable feature. Anyone specific who handles Spanish calls?
+
+Dr. Thompson: Rosa Garcia, our bilingual nurse coordinator.
+
+Agent: Perfect. I'll document that. We should be good to go for implementation.
+
+Dr. Thompson: Awesome. When can we start?
+
+Agent: Next week. We'll have everything configured by Wednesday.

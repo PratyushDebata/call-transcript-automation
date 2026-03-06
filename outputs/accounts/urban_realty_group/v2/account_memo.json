@@ -1,0 +1,38 @@
+{
+  "account_id": "urban_realty_group",
+  "company_name": "urban realty group",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Saturday",
+      "Sunday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "PST"
+  },
+  "office_address": "",
+  "services_supported": [
+    "general support"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: If it's a buyer or renter, we take their info and have an agent call b",
+    "Mentioned in context: Agent: Got you. Emergency maintenance routing after hours. Anyone specific?"
+  ],
+  "emergency_routing_rules": "Agent: Got you. Emergency maintenance routing after hours. Anyone specific?",
+  "non_emergency_routing_rules": "Not specified in transcript",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "Alex: Our property management team. There are currently 4 people there. After hours, maintenance emergencies - like a burst pipe - should go to our facilities hotline.",
+  "office_hours_flow_summary": "Standard business hours call flow: Greet caller, identify purpose, collect contact info, route to appropriate department.",
+  "questions_or_unknowns": [
+    "Office address not mentioned in transcript"
+  ],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:43:58.838399 [Updated during onboarding call]",
+  "created_at": "2026-03-06T07:41:11.041811",
+  "updated_at": "2026-03-06T07:43:58.839580"
+}

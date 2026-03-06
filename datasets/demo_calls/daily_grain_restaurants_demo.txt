@@ -1,0 +1,35 @@
+Agent: Hello! Thank you for calling TechVendor Solutions. How can I help you?
+
+Prospect: Hi, I'm calling from The Daily Grain restaurants. I'm Jessica Rodriguez, the General Manager.
+
+Agent: Hi Jessica! What brings you in today?
+
+Prospect: We run three restaurant locations and we're getting swamped with calls - reservations, special requests, complaints, catering inquiries. We need a better system.
+
+Agent: That sounds challenging. What are your current pain points?
+
+Prospect: Our staff is answering the phone at the host stand, which pulls them away from serving customers. We lose reservations that way. And after hours, we just let it go to voicemail but we miss important calls about catering orders.
+
+Agent: So you need to capture reservation requests, catering orders, and complaints. When are you open?
+
+Prospect: Each location is a bit different, but mostly Tuesday through Thursday 5 PM to 10 PM, Friday and Saturday 11 AM to 11 PM, Sunday 11 AM to 9 PM. Closed Mondays.
+
+Agent: Interesting variable hours. Do all three locations have the same schedule?
+
+Prospect: Pretty much the same. We're all in the Pacific time zone. Our main location is at 123 Grain Street, San Francisco. Then we have Oakland and San Jose locations too.
+
+Agent: And catering inquiries?
+
+Prospect: Those are important because they can be large orders. Those should probably go to a manager directly if we can.
+
+Agent: Who would be the catering contact?
+
+Prospect: Our head chef, David Kim. For reservations, the host staff handles those. For complaints, a manager.
+
+Agent: Got it. Can I get your contact information?
+
+Prospect: Of course. 555-0198 and jessica@thedailygrain.com
+
+Agent: Perfect. We'll design a system for multi-location restaurant management. Talk soon!
+
+Prospect: Sounds great!

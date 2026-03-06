@@ -1,0 +1,45 @@
+Agent: Hello, thank you for calling TechVendor Solutions. How can I help you today?
+
+Prospect: Hi, I'm calling to see if your platform could help our company with customer support automation.
+
+Agent: Great! I'd be happy to tell you about our solutions. First, what's your company name?
+
+Prospect: We're called CloudFlow Systems, a SaaS company with around 50 employees. We handle everything from customer onboarding to technical support.
+
+Agent: Perfect. And what's your name?
+
+Prospect: I'm Sarah Chen, VP of Operations.
+
+Agent: Nice to meet you, Sarah. Can I get a phone number to follow up with you?
+
+Prospect: Sure, it's 555-0142.
+
+Agent: Thanks. So you mentioned needing support automation. What are your main challenges right now?
+
+Prospect: We operate Monday through Friday, 9 AM to 5 PM Eastern time. We get a lot of after-hours inquiries we can't handle. Customers also get frustrated when they hit our emergency line for non-emergencies.
+
+Agent: I understand. So you need to categorize calls and route emergency vs. non-emergency differently?
+
+Prospect: Exactly. We also have integrations with Salesforce and our ticketing system. We'd need the agent to work with those somehow.
+
+Agent: That's definitely doable. We have customers in similar situations. Regarding emergency calls, how would you define an actual emergency for CloudFlow?
+
+Prospect: If a customer's system is completely down or they can't access their account, that's emergency. Anything else - feature questions, billing, general support - can wait until business hours.
+
+Agent: Got it. And where's your office located?
+
+Prospect: We're in Boston, Massachusetts - 456 Tech Boulevard, Suite 200.
+
+Agent: Perfect. One more thing - when a caller can't reach an agent, what happens now?
+
+Prospect: Right now they hit voicemail. We'd love to get them to a human faster or at least get better information if they have to leave a message.
+
+Agent: Absolutely. I think our platform could really help. Let me get your email so I can send over a customized proposal.
+
+Prospect: Sure, it's sarah.chen@cloudflowsystems.com
+
+Agent: Wonderful! I'll have our team put together something for you and we can schedule a follow-up call next week. Is there anything else you'd like to know?
+
+Prospect: No, I think that covers it for now. Thanks for your time.
+
+Agent: Thank you, Sarah. We'll be in touch soon!

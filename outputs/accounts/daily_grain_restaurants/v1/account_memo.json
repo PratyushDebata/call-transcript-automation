@@ -1,0 +1,39 @@
+{
+  "account_id": "daily_grain_restaurants",
+  "company_name": "daily grain restaurants",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "PST"
+  },
+  "office_address": "Prospect: Pretty much the same. We're all in the Pacific time zone. Our main location is at 123 Grain Street, San Francisco. Then we have Oakland and San Jose locations too.",
+  "services_supported": [
+    "customer support",
+    "scheduling"
+  ],
+  "emergency_definition": [
+    "Not specified"
+  ],
+  "emergency_routing_rules": "Not specified in transcript",
+  "non_emergency_routing_rules": "Not specified in transcript",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "Prospect: Our staff is answering the phone at the host stand, which pulls them away from serving customers. We lose reservations that way. And after hours, we just let it go to voicemail but we miss important calls about catering orders.",
+  "office_hours_flow_summary": "Standard business hours call flow: Greet caller, identify purpose, collect contact info, route to appropriate department.",
+  "questions_or_unknowns": [],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:41:10.921735",
+  "created_at": "2026-03-06T07:41:10.921735",
+  "updated_at": "2026-03-06T07:41:10.921735"
+}

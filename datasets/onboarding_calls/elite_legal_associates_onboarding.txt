@@ -1,0 +1,33 @@
+Agent: Jennifer, welcome! Let's finalize the setup for Elite Legal Associates.
+
+Jennifer: Hi! Yes, I have a few updates. First, I talked with the partners and we want to track client matters by case type more systematically.
+
+Agent: Okay, so more structured routing by case type?
+
+Jennifer: Right. Also, we found out we have an administrative assistant who can handle some calls during business hours - she does intake. Should she be in the routing?
+
+Agent: Absolutely, we can add her to the call tree. What's her name?
+
+Jennifer: Michelle. She handles initial intake for all matter types and screens potential clients.
+
+Agent: Perfect. So Michelle is the first point of contact for initial intake?
+
+Jennifer: Exactly. Then from there, it routes to the appropriate attorney. Oh, and I realized we should also route based on urgency - like someone arrested needs to go to a criminal attorney immediately, but someone asking about pricing can wait.
+
+Agent: Got it. Do you want the system to ask about urgency?
+
+Jennifer: If possible, yes. Or maybe ask what kind of matter it is first?
+
+Agent: We can do both. We'll ask about matter type, then urgency. Who goes on-call after hours?
+
+Jennifer: It rotates weekly among the three partners: myself, Mark Johnson, and Patricia Chen.
+
+Agent: Can you send us the rotation schedule?
+
+Jennifer: Sure, I'll email it to you. One more thing - we also just opened a satellite office in Providence, Rhode Island. Same hours though.
+
+Agent: Got it, I'll note that. Any other locations?
+
+Jennifer: Not yet. That's it for now.
+
+Agent: Excellent. We're ready to deploy next week.

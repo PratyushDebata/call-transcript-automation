@@ -1,0 +1,44 @@
+{
+  "account_id": "cloudflow_systems",
+  "company_name": "cloudflow systems",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Friday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "EST"
+  },
+  "office_address": "",
+  "services_supported": [
+    "customer support",
+    "sales",
+    "scheduling",
+    "billing",
+    "technical support",
+    "account management"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: We operate Monday through Friday, 9 AM to 5 PM Eastern time. We get a ",
+    "Mentioned in context: Prospect: If a customer's system is completely down or they can't access their a"
+  ],
+  "emergency_routing_rules": "Prospect: We operate Monday through Friday, 9 AM to 5 PM Eastern time. We get a lot of after-hours inquiries we can't handle. Customers also get frustrated when they hit our emergency line for non-emergencies.",
+  "non_emergency_routing_rules": "Agent: I understand. So you need to categorize calls and route emergency vs. non-emergency differently?",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [
+    "Prospect: Exactly. We also have integrations with Salesforce and our ticketing system. We'd need the agent to work with those somehow."
+  ],
+  "after_hours_flow_summary": "After hours flow: Greet caller, identify if emergency, collect details, schedule follow-up during business hours.",
+  "office_hours_flow_summary": "Prospect: If a customer's system is completely down or they can't access their account, that's emergency. Anything else - feature questions, billing, general support - can wait until business hours.",
+  "questions_or_unknowns": [
+    "Office address not mentioned in transcript"
+  ],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:41:10.902474",
+  "created_at": "2026-03-06T07:41:10.902474",
+  "updated_at": "2026-03-06T07:41:10.902474"
+}

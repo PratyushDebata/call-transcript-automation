@@ -1,0 +1,41 @@
+{
+  "account_id": "healthfirst_clinic",
+  "company_name": "healthfirst clinic",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "EST"
+  },
+  "office_address": "Prospect: We're open Monday through Friday, 8 AM to 6 PM, and Saturday 9 AM to 1 PM. Eastern time. We're located at 789 Maple Street, Springfield.",
+  "services_supported": [
+    "customer support",
+    "scheduling",
+    "technical support"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: We have patient check-ins, appointment scheduling, prescription refill",
+    "Mentioned in context: Prospect: We have patient check-ins, appointment scheduling, prescription refill",
+    "Mentioned in context: Prospect: Things like chest pain, severe allergic reactions, trauma - anything t"
+  ],
+  "emergency_routing_rules": "Prospect: We have patient check-ins, appointment scheduling, prescription refills, and medical emergencies. Obviously, emergency calls are critical.",
+  "non_emergency_routing_rules": "Prospect: Those go to our nurse hotline, which is monitored 24/7. It's a separate number but we want the initial call to route to it automatically if they say it's an emergency.",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [
+    "Agent: Perfect. Any technical requirements?"
+  ],
+  "after_hours_flow_summary": "After hours flow: Greet caller, identify if emergency, collect details, schedule follow-up during business hours.",
+  "office_hours_flow_summary": "Standard business hours call flow: Greet caller, identify purpose, collect contact info, route to appropriate department.",
+  "questions_or_unknowns": [],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:41:10.953439",
+  "created_at": "2026-03-06T07:41:10.953439",
+  "updated_at": "2026-03-06T07:41:10.953439"
+}

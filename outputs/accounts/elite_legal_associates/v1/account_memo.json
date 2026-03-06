@@ -1,0 +1,35 @@
+{
+  "account_id": "elite_legal_associates",
+  "company_name": "elite legal associates",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Friday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "EST"
+  },
+  "office_address": "Prospect: Downtown Boston, 123 Legal Street. We're open Monday through Friday, 9 AM to 5 PM Eastern. After hours, we have an answering service that takes messages.",
+  "services_supported": [
+    "customer support"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: clients call in with urgent matters - someone arrested, family emergen",
+    "Mentioned in context: Prospect: Downtown Boston, 123 Legal Street. We're open Monday through Friday, 9"
+  ],
+  "emergency_routing_rules": "Not specified in transcript",
+  "non_emergency_routing_rules": "Prospect: clients call in with urgent matters - someone arrested, family emergencies - and we need to route them appropriately. We also get a lot of cold calls from people who aren't clients.",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "Prospect: Downtown Boston, 123 Legal Street. We're open Monday through Friday, 9 AM to 5 PM Eastern. After hours, we have an answering service that takes messages.",
+  "office_hours_flow_summary": "Standard business hours call flow: Greet caller, identify purpose, collect contact info, route to appropriate department.",
+  "questions_or_unknowns": [],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:41:10.937027",
+  "created_at": "2026-03-06T07:41:10.937027",
+  "updated_at": "2026-03-06T07:41:10.937027"
+}

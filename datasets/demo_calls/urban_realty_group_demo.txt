@@ -1,0 +1,43 @@
+Agent: Good morning! Thanks for calling TechVendor Solutions. Who am I speaking with?
+
+Prospect: Hi, I'm Alex Martinez, Operations Manager at Urban Realty Group.
+
+Agent: Hi Alex! Tell me about Urban Realty?
+
+Prospect: We're a real estate firm with about 25 agents across the city. We handle residential and commercial properties.
+
+Agent: What brings you to us today?
+
+Prospect: We get calls from potential buyers, sellers, and tenants at all hours. Our agents are often showing properties, so they can't always take calls. We need something that can take information and route it properly.
+
+Agent: That makes sense. What information do you need to collect?
+
+Prospect: Name, phone, and what they're interested in - buying, selling, or renting. Also what type of property.
+
+Agent: And then how do you route?
+
+Prospect: If it's a buyer or renter, we take their info and have an agent call back. For sellers, those are more urgent because it might be a serious lead.
+
+Agent: Got it. What are your business hours?
+
+Prospect: Monday through Saturday, 9 AM to 6 PM, Pacific time. We're closed Sundays.
+
+Agent: And your office location?
+
+Prospect: Los Angeles, California. 555 Real Estate Boulevard, Suite 100.
+
+Agent: What about after hours?
+
+Prospect: We take messages. Urgent ones - like someone wants to list a property - get priority callbacks the next day.
+
+Agent: Do you have specific team members for different property types?
+
+Prospect: We have three residential agents, two commercial specialists, and a property management team.
+
+Agent: Can I get your contact info?
+
+Prospect: Sure. 555-0167 and alex@urbanrealty.com
+
+Agent: Perfect. We'll put together a proposal for a real estate call system.
+
+Prospect: Great, thanks!

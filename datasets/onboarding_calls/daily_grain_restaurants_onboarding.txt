@@ -1,0 +1,31 @@
+Agent: Jessica, thanks for coming back. Let's finalize things for The Daily Grain.
+
+Jessica: Hi! I've been thinking about this more and realized we need a couple changes from what I mentioned.
+
+Agent: Sure, what's on your mind?
+
+Jessica: First, we're thinking about opening a fourth location in Santa Cruz next month. Same hours and format as the others. Should we set that up now?
+
+Agent: We can prepare for it. Once it's open, we can activate it. Good timing.
+
+Jessica: Also, I talked to David about catering and he said there's a specific process. Large catering orders - over $500 - should go to him directly. Smaller ones, his assistant can handle.
+
+Agent: Got it. So two tiers of catering based on order size?
+
+Jessica: Right. His assistant is Maria. And one more thing - we do a lot of private events and group bookings. That's becoming a bigger part of business.
+
+Agent: Should that be a separate call type from regular reservations?
+
+Jessica: Yes, definitely. Those also go to David because he needs to coordinate kitchen and front of house.
+
+Agent: Perfect. David is getting quite busy! Anything else?
+
+Jessica: Just one logistics thing - each location has a separate phone number, but we'd like the system to work across all locations with a central number too.
+
+Agent: That's doable. So one central number that can route to specific locations?
+
+Jessica: Exactly. That way we can do a local campaign but also have a main number.
+
+Agent: Excellent. We're ready to set up. October 1st?
+
+Jessica: Perfect!

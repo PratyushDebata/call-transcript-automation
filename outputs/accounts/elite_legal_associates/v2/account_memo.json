@@ -1,0 +1,41 @@
+{
+  "account_id": "elite_legal_associates",
+  "company_name": "elite legal associates",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Friday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "EST"
+  },
+  "office_address": "Prospect: Downtown Boston, 123 Legal Street. We're open Monday through Friday, 9 AM to 5 PM Eastern. After hours, we have an answering service that takes messages.",
+  "services_supported": [
+    "customer support",
+    "sales",
+    "scheduling"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: clients call in with urgent matters - someone arrested, family emergen",
+    "Mentioned in context: Prospect: Downtown Boston, 123 Legal Street. We're open Monday through Friday, 9",
+    "Not specified"
+  ],
+  "emergency_routing_rules": "Not specified in transcript",
+  "non_emergency_routing_rules": "Jennifer: Exactly. Then from there, it routes to the appropriate attorney. Oh, and I realized we should also route based on urgency - like someone arrested needs to go to a criminal attorney immediately, but someone asking about pricing can wait.",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": "Agent: We can do both. We'll ask about matter type, then urgency. Who goes on-call after hours?",
+  "office_hours_flow_summary": "Jennifer: Right. Also, we found out we have an administrative assistant who can handle some calls during business hours - she does intake. Should she be in the routing?",
+  "questions_or_unknowns": [],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:43:58.811477 [Updated during onboarding call]",
+  "created_at": "2026-03-06T07:41:10.937027",
+  "updated_at": "2026-03-06T07:43:58.812572"
+}

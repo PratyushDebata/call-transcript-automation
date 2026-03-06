@@ -1,0 +1,18 @@
+# Call Transcript Automation Pipeline Requirements
+# No external APIs or paid services required
+# Python 3.8+
+
+# Standard library only - no external dependencies required!
+# This project uses only Python standard library:
+# - json: for JSON serialization
+# - re: for regex pattern matching
+# - os: for file operations
+# - pathlib: for path manipulation
+# - typing: for type hints
+# - logging: for structured logging
+# - datetime: for timestamps
+
+# Optional for enhanced functionality:
+# pip install ollama  # for local LLM extraction (optional)
+# pip install pylint  # for code linting (optional)
+# pip install pytest  # for testing (optional)

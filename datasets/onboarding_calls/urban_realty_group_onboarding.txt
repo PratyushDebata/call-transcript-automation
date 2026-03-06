@@ -1,0 +1,29 @@
+Agent: Alex, welcome back! Let's finalize the setup for Urban Realty Group.
+
+Alex: Hi! Thanks for getting back to us so quickly. I've had some more discussions with the team.
+
+Agent: Great, what have you learned?
+
+Alex: First, we realized that commercial property inquiries are actually separate - they mostly come through email, not phone calls, so we don't need to worry about those for now.
+
+Agent: Okay, so we'll focus on residential properties - buying, selling, renting. Good to clarify.
+
+Alex: Also, we added a new division - property management. People call with maintenance requests for units we manage. That's a third call type.
+
+Agent: New category: Property management maintenance requests. Who handles those?
+
+Alex: Our property management team. There are currently 4 people there. After hours, maintenance emergencies - like a burst pipe - should go to our facilities hotline.
+
+Agent: Got you. Emergency maintenance routing after hours. Anyone specific?
+
+Alex: It goes to Premier Facilities. Here's the number: 555-0212.
+
+Agent: Perfect. Anything else from the team?
+
+Alex: Yes, one scheduling thing. From April through September we're busier, especially evenings. Could we theoretically extend hours then?
+
+Agent: You could change the hours seasonally. I'll mark that as a future capability. What about your current operation - anything else?
+
+Alex: I think that's it. Can we start next week?
+
+Agent: Absolutely. We'll have everything ready by Monday.

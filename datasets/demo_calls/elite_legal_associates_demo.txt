@@ -1,0 +1,39 @@
+Agent: Hello, thank you for calling TechVendor Solutions. Who am I speaking with?
+
+Prospect: Hi, this is Jennifer Lee from Elite Legal Associates. We're a law firm and we're looking to improve our client intake process.
+
+Agent: Great! Tell me about Elite Legal Associates.
+
+Prospect: We're a small law practice - about 12 attorneys. We handle criminal defense, family law, and some corporate work. Right now our phone system is a nightmare.
+
+Agent: What's the main problem?
+
+Prospect: clients call in with urgent matters - someone arrested, family emergencies - and we need to route them appropriately. We also get a lot of cold calls from people who aren't clients.
+
+Agent: So you need to distinguish between existing clients and potential clients?
+
+Prospect: Exactly. And within existing clients, criminal cases are more urgent than other matters. Is it possible to detect what someone's case type is just from their call?
+
+Agent: It's challenging but we can ask clarifying questions. Where is your office?
+
+Prospect: Downtown Boston, 123 Legal Street. We're open Monday through Friday, 9 AM to 5 PM Eastern. After hours, we have an answering service that takes messages.
+
+Agent: And for urgent matters after hours?
+
+Prospect: There's a partner rotation. We provide clients with an after-hours number for true emergencies.
+
+Agent: That's good. Do you get after-hours calls on that line?
+
+Prospect: Yes, probably 5-10 per week. Those need to go to whoever's on call.
+
+Agent: Do you have a way to manage that rotation?
+
+Prospect: We have a spreadsheet. Maybe we could automate that somehow?
+
+Agent: Definitely possible. Can I get your contact info?
+
+Prospect: Sure. It's 555-0156 and jennifer@elitelegal.com
+
+Agent: Perfect. We'll put together a proposal for law firm call handling and reach out next week.
+
+Prospect: Sounds good!

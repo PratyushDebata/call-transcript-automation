@@ -1,0 +1,46 @@
+{
+  "account_id": "cloudflow_systems",
+  "company_name": "cloudflow systems",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "EST"
+  },
+  "office_address": "Agent: Sure, let's address them. What are you thinking?",
+  "services_supported": [
+    "customer support",
+    "sales",
+    "scheduling",
+    "billing",
+    "technical support",
+    "account management"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: We operate Monday through Friday, 9 AM to 5 PM Eastern time. We get a ",
+    "Mentioned in context: Prospect: If a customer's system is completely down or they can't access their a",
+    "Mentioned in context: Agent: That's a smart refinement. So we need conditional routing based on time o"
+  ],
+  "emergency_routing_rules": "Agent: That's a smart refinement. So we need conditional routing based on time of day and emergency status. Absolutely doable.",
+  "non_emergency_routing_rules": "Not specified in transcript",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [
+    "Prospect: Exactly. We also have integrations with Salesforce and our ticketing system. We'd need the agent to work with those somehow.",
+    "Agent: That's helpful. One more item - any new integrations we should know about?",
+    "Sarah: Actually, we also use Intercom for messaging. There's an API, but integration might be tricky. Can you note that as a technical constraint?"
+  ],
+  "after_hours_flow_summary": "Sarah: Our VP of Finance, but also those should only happen during business hours. After hours, we just take their contact info and promise to follow up.",
+  "office_hours_flow_summary": "Agent: Good to know. So we'll add Saturday to your business hours. What about that other thing you mentioned?",
+  "questions_or_unknowns": [],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:43:58.784248 [Updated during onboarding call]",
+  "created_at": "2026-03-06T07:41:10.902474",
+  "updated_at": "2026-03-06T07:43:58.787420"
+}

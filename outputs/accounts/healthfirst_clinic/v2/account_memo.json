@@ -1,0 +1,47 @@
+{
+  "account_id": "healthfirst_clinic",
+  "company_name": "healthfirst clinic",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Friday",
+      "Saturday",
+      "Tuesday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "start": "",
+    "end": "",
+    "timezone": "EST"
+  },
+  "office_address": "Prospect: We're open Monday through Friday, 8 AM to 6 PM, and Saturday 9 AM to 1 PM. Eastern time. We're located at 789 Maple Street, Springfield.",
+  "services_supported": [
+    "customer support",
+    "scheduling",
+    "technical support"
+  ],
+  "emergency_definition": [
+    "Mentioned in context: Prospect: We have patient check-ins, appointment scheduling, prescription refill",
+    "Mentioned in context: Prospect: We have patient check-ins, appointment scheduling, prescription refill",
+    "Mentioned in context: Prospect: Things like chest pain, severe allergic reactions, trauma - anything t",
+    "Not specified"
+  ],
+  "emergency_routing_rules": "Not specified in transcript",
+  "non_emergency_routing_rules": "Dr. Thompson: One more thing - we occasionally have Spanish-speaking patients. It would be great if the system could detect that and route to our bilingual staff.",
+  "call_transfer_rules": {
+    "timeout": 30,
+    "retries": 2,
+    "fallback_message": "We're unable to reach an agent. Please leave a message."
+  },
+  "integration_constraints": [
+    "Agent: Perfect. Any technical requirements?",
+    "Dr. Thompson: First, I mentioned the Epic integration. Our IT person says there's an API available, but it requires authentication. Will that be an issue?",
+    "Agent: It shouldn't be. We can work with API authentication. I'll note that as a technical requirement. Anything else?"
+  ],
+  "after_hours_flow_summary": "Dr. Thompson: Right. Also, after hours emergencies - we want those to go to our main hospital's ER instead of just our nurse line if we can't reach anyone.",
+  "office_hours_flow_summary": "Standard business hours call flow: Greet caller, identify purpose, collect contact info, route to appropriate department.",
+  "questions_or_unknowns": [],
+  "notes": "Extracted from demo call transcript on 2026-03-06T07:43:58.824481 [Updated during onboarding call]",
+  "created_at": "2026-03-06T07:41:10.953439",
+  "updated_at": "2026-03-06T07:43:58.826480"
+}

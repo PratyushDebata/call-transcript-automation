@@ -1,0 +1,190 @@
+{
+  "name": "Call Transcript Automation Pipeline",
+  "nodes": [
+    {
+      "displayName": "Webhook",
+      "name": "webhook",
+      "nodeType": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "webhookId": "call-transcript-webhook",
+      "parameters": {
+        "path": "transcript-upload",
+        "responseMode": "responseNode",
+        "responseData": "lastNode"
+      },
+      "description": "Trigger when transcript is uploaded"
+    },
+    {
+      "displayName": "File Path from Upload",
+      "name": "getFilePath",
+      "nodeType": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [450, 300],
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "filePath",
+              "value": "{{ $json.file.path }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "displayName": "Is Demo or Onboarding?",
+      "name": "detectCallType",
+      "nodeType": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [650, 300],
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "{{ $json.filePath }}",
+              "operation": "contains",
+              "value2": "demo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "displayName": "Pipeline A: Process Demo Call",
+      "name": "demoPipeline",
+      "nodeType": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [450, 150],
+      "parameters": {
+        "command": "python scripts/extract_account_data.py {{ $json.filePath }} && python scripts/generate_agent_prompt.py"
+      },
+      "description": "Run demo extraction and agent spec generation"
+    },
+    {
+      "displayName": "Pipeline B: Process Onboarding Call",
+      "name": "onboardingPipeline",
+      "nodeType": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [450, 450],
+      "parameters": {
+        "command": "python scripts/apply_updates.py {{ $json.filePath }} && python scripts/generate_changelog.py"
+      },
+      "description": "Apply updates and generate changelog"
+    },
+    {
+      "displayName": "Save Results",
+      "name": "saveResults",
+      "nodeType": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [850, 300],
+      "parameters": {
+        "command": "ls -la outputs/accounts/"
+      },
+      "description": "Verify outputs were saved"
+    },
+    {
+      "displayName": "Send Notification",
+      "name": "notification",
+      "nodeType": "n8n-nodes-base.slack",
+      "typeVersion": 2,
+      "position": [1050, 300],
+      "parameters": {
+        "authentication": "slackApi",
+        "channel": "#automation",
+        "text": "Pipeline complete! Account {{ $json.accountId }} processed.",
+        "otherOptions": {}
+      },
+      "credentials": {
+        "slackApi": "slack_webhook"
+      }
+    }
+  ],
+  "connections": {
+    "webhook": {
+      "main": [
+        [
+          {
+            "node": "getFilePath",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "getFilePath": {
+      "main": [
+        [
+          {
+            "node": "detectCallType",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "detectCallType": {
+      "main": [
+        [
+          {
+            "node": "demoPipeline",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "onboardingPipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "demoPipeline": {
+      "main": [
+        [
+          {
+            "node": "saveResults",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "onboardingPipeline": {
+      "main": [
+        [
+          {
+            "node": "saveResults",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "saveResults": {
+      "main": [
+        [
+          {
+            "node": "notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "timezone": "UTC"
+  },
+  "staticData": null,
+  "tags": [
+    "automation",
+    "transcripts",
+    "call-handling"
+  ]
+}

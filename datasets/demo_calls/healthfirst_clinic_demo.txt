@@ -1,0 +1,39 @@
+Agent: Hello, this is the TechVendor Solutions demo line. How can I help you?
+
+Prospect: Hi, I'm calling from HealthFirst Clinic. We're a medical clinic and we need to set up a better call routing system.
+
+Agent: Welcome! What's your name?
+
+Prospect: I'm Dr. Marcus Thompson, Medical Director.
+
+Agent: Nice to meet you, Dr. Thompson. What are the main call types you handle?
+
+Prospect: We have patient check-ins, appointment scheduling, prescription refills, and medical emergencies. Obviously, emergency calls are critical.
+
+Agent: Absolutely. What would constitute an emergency for your clinic?
+
+Prospect: Things like chest pain, severe allergic reactions, trauma - anything that requires immediate medical attention. Those need to go to our emergency line immediately.
+
+Agent: And your office hours?
+
+Prospect: We're open Monday through Friday, 8 AM to 6 PM, and Saturday 9 AM to 1 PM. Eastern time. We're located at 789 Maple Street, Springfield.
+
+Agent: Got it. For non-emergencies, who handles those calls?
+
+Prospect: Our front desk staff handles scheduling. Prescription refills go to the nursing station. General questions go to whoever's available.
+
+Agent: And emergencies?
+
+Prospect: Those go to our nurse hotline, which is monitored 24/7. It's a separate number but we want the initial call to route to it automatically if they say it's an emergency.
+
+Agent: Perfect. Any technical requirements?
+
+Prospect: We use Epic for our patient records. We'd need the system to work with that, or at least not interfere with it.
+
+Agent: Noted. Can I get your contact information to follow up?
+
+Prospect: Sure, it's (555) 0183 and marcus.thompson@healthfirstclinic.com.
+
+Agent: Excellent. We'll prepare a proposal for medical clinic call handling and reach out early next week.
+
+Prospect: Great, thanks!

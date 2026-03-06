@@ -1,0 +1,35 @@
+Agent: Sarah, welcome! Thanks for coming back. Let's walk through how we'll set up the automation for CloudFlow Systems.
+
+Sarah: Hi! Yeah, I've had a chance to think about this more. A couple things have come up.
+
+Agent: Sure, let's address them. What are you thinking?
+
+Sarah: First, we actually found out we also do weekend work on Saturdays from 10 AM to 2 PM. But it's just a skeleton crew answering basic questions.
+
+Agent: Good to know. So we'll add Saturday to your business hours. What about that other thing you mentioned?
+
+Sarah: We've been looking at our call patterns and realized we need different routing depending on the time. Like, between 4 and 5 PM we're usually short-staffed, so emergencies should go to our dev lead directly instead of the support queue.
+
+Agent: That's a smart refinement. So we need conditional routing based on time of day and emergency status. Absolutely doable.
+
+Sarah: Also, I want to add a fourth category - pre-sales calls. If someone's considering using our product and has questions, that should go to our sales team immediately.
+
+Agent: Got it. So now we have: emergency, pre-sales, general support, and billing. Pre-sales goes to sales team?
+
+Sarah: Right. Our sales team is sales@cloudflow.tech. And I also realized we need to handle refund requests as a separate escalation path.
+
+Agent: Refund requests are a specific category. Who should those go to?
+
+Sarah: Our VP of Finance, but also those should only happen during business hours. After hours, we just take their contact info and promise to follow up.
+
+Agent: That's helpful. One more item - any new integrations we should know about?
+
+Sarah: Actually, we also use Intercom for messaging. There's an API, but integration might be tricky. Can you note that as a technical constraint?
+
+Agent: Absolutely, I'll mark that. Anything else for CloudFlow?
+
+Sarah: I think that's it for now. When can we start?
+
+Agent: We can go live with this next week. I'm documenting all these changes and we'll send you the updated configuration.
+
+Sarah: Perfect. Thanks!
